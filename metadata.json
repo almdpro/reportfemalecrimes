@@ -1,0 +1,6 @@
+{
+  "name": "Men's Rights Bangladesh",
+  "description": "বাংলাদেশে পুরুষদের আইনি বা সামাজিক হয়রানির সচেতনতা, অপপ্রচার ট্র্যাকিং এবং অভিযোগ জমা দেওয়ার প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
